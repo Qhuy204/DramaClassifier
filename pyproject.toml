@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "drama-video-classifier"
+version = "0.1.0"
+description = "Catalog and classify drama videos from X HAR captures"
+requires-python = ">=3.10"
+dependencies = [
+  "numpy>=1.24",
+  "Pillow>=10.0",
+  "requests>=2.31",
+  "python-dotenv>=1.0",
+]
+
+[project.scripts]
+drama-classify = "drama_video_classifier.drama_tool:main"
+drama-build-catalog = "drama_video_classifier.build_catalog:main"
+drama-export-catalog = "drama_video_classifier.export_catalog_csv:main"
+drama-autolabel = "drama_video_classifier.autolabel_remaining:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
