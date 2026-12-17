@@ -77,3 +77,7 @@ Review results before using them for bulk actions.
 - `scripts/` contains checksum-verified upload and cleanup helpers from earlier workflows.
 - `data/processed/` and `reports/` contain generated data and outputs.
 - `data/thumbnails/` contains the locally cached preview images.
+
+## December 17 drama upload
+
+The public Google Drive folder [17.12](https://drive.google.com/drive/folders/1Njjo9fMwILugAe-Cs1Jle7BtWTCsMBLI) contains 283 caption-reviewed drama videos: 12 from StoryAIHub and 271 from KaiiiiiPower. The selected manifest and per-file Drive verification results are in `reports/17.12_drama_manifest.json` and `reports/17.12_drive_upload_results.json`. Non-drama posts were excluded. Each downloaded temporary video was removed only after Drive checksum and size verification.
