@@ -45,9 +45,9 @@ The catalog stores one row per unique media ID. Each row includes caption, autho
 
 ## Labels and training
 
-`data/processed/labels.csv` uses `label=1` for drama and `label=0` for non-drama. The current catalog has 2,858 videos. All have label rows: 1,194 curated labels and 1,664 automatic labels. The automatic rows are marked by their `source` values and excluded from training until reviewed.
+`data/processed/labels.csv` uses `label=1` for drama and `label=0` for non-drama. The current catalog has 3,230 videos and each has a label row: 1,566 caption-reviewed labels and 1,664 earlier automatic labels. Automatic rows are marked by their `source` values and excluded from training until reviewed.
 
-Of the automatic labels, 761 came from drama caption markers, 85 from non-drama caption markers, and 818 were low-confidence pseudo-labels copied from the previous model. See `reports/autolabel_audit.csv` for the source caption, rule/reason, and confidence tier. Do not treat pseudo-labels as verified ground truth.
+Of the automatic labels, 761 came from drama caption markers, 85 from non-drama caption markers, and 818 were low-confidence pseudo-labels copied from the previous model. Caption review added 372 rows for MFLixAI, StoryAIHub, and KaiiiiiPower. See `reports/autolabel_audit.csv` for the earlier automatic-label captions, reasons, and confidence tiers; the reviewed source and label for each newer row are recorded in `data/processed/labels.csv`. Do not treat pseudo-labels as verified ground truth.
 
 Train or refresh the model using curated labels only:
 
